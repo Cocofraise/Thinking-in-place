@@ -16,7 +16,7 @@ language:
 
 # Thinking in Place (TiP)
 
-> **No weights here.** This is an inference method for llama.cpp, applied to a GGUF you already have. Hugging Face lists it as a model because it has no repository type for methods. Code: [GitHub](https://github.com/Cocofraise/Thinking-in-place#readme) · Windows build: [v1.0](https://github.com/Cocofraise/Thinking-in-place/releases/tag/v1.0) · Paper: [DOI 10.5281/zenodo.24507288](https://doi.org/10.5281/zenodo.24507288)
+> **No weights here.** This is an inference method for llama.cpp, applied to a GGUF you already have. Hugging Face lists it as a model because it has no repository type for methods. Code: [GitHub](https://github.com/Cocofraise/Thinking-in-place#readme) · Windows build: [v1.0](https://github.com/Cocofraise/Thinking-in-place/releases/tag/v1.0) · Paper: [DOI 10.5281/zenodo.24507287](https://doi.org/10.5281/zenodo.24507287)
 
 **Upgrade the model you already run.** No bigger download, no retraining, no extra weights: one variable, and a frozen model thinks harder when the question is hard. 92 → 103 of 108 checkable reasoning items on a 9B. It costs time (about 2× per token) and nothing else.
 
@@ -29,7 +29,7 @@ Training-free recurrent depth for hybrid attention / state-space models, as a ll
 The patch modifies the inference graph so that a frozen, pretrained model re-applies its own full-attention blocks several times per generated token, each time pulled back toward the block's original input. You keep your GGUF and set one variable.
 
 - **Author:** Vincent Mathieu Malet · ORCID [0009-0003-9945-7296](https://orcid.org/0009-0003-9945-7296) · independent researcher · cocofraise974@gmail.com
-- **Paper:** *Thinking in Place: Anchored Recurrent Depth and the Convergence of Modeling*, in `paper/` (English and French), DOI [10.5281/zenodo.24507288](https://doi.org/10.5281/zenodo.24507288)
+- **Paper:** *Thinking in Place: Anchored Recurrent Depth and the Convergence of Modeling*, in `paper/` (English and French), DOI [10.5281/zenodo.24507287](https://doi.org/10.5281/zenodo.24507287)
 - **Code:** https://github.com/Cocofraise/Thinking-in-place#readme · **Windows build:** [v1.0 release](https://github.com/Cocofraise/Thinking-in-place/releases/tag/v1.0)
 - **Base:** llama.cpp `af5c583` (2026-11-23)
 - **Licence:** non-commercial. Thinking in Place additions under PolyForm Noncommercial 1.0.0, documentation and paper under CC BY-NC 4.0, llama.cpp itself under MIT. **Commercial use requires a licence from the author** (see `LICENSE-TIP.md`).

@@ -2,7 +2,7 @@
 
 **Upgrade the model you already run.** No bigger download, no retraining, no extra weights: one variable, and a frozen model thinks harder when the question is hard.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24507288.svg)](https://doi.org/10.5281/zenodo.24507288)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24507287.svg)](https://doi.org/10.5281/zenodo.24507287)
 [![Release](https://img.shields.io/github/v/release/Cocofraise/Thinking-in-place?label=Windows%20build)](https://github.com/Cocofraise/Thinking-in-place/releases/tag/v1.0)
 
 <picture>
@@ -12,7 +12,7 @@
 
 Thinking in Place is a patch on top of [llama.cpp](https://github.com/ggml-org/llama.cpp). A model normally reads each token once through its layers. Here its attention blocks go over the same token several times, each pass anchored to where it started, before the next token is written. Nothing is trained and nothing is added to the file: you keep your GGUF.
 
-- **Paper:** *Thinking in Place: Anchored Recurrent Depth and the Convergence of Modeling*, DOI [10.5281/zenodo.24507288](https://doi.org/10.5281/zenodo.24507288)
+- **Paper:** *Thinking in Place: Anchored Recurrent Depth and the Convergence of Modeling*, DOI [10.5281/zenodo.24507287](https://doi.org/10.5281/zenodo.24507287)
 - **Windows + NVIDIA build:** [v1.0 release](https://github.com/Cocofraise/Thinking-in-place/releases/tag/v1.0)
 - **Full documentation:** [TIP.md](TIP.md) (mechanism, settings, measurements, limits)
 
